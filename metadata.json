@@ -1,0 +1,5 @@
+{
+  "name": "Zoom-Zoho Bridge Admin Console",
+  "description": "A high-performance editorial dashboard for managing Zoom and Zoho integrations, featuring real-time activity tracking, automated sync scheduling, and a guided handoff flow to Anti-Gravity environments.",
+  "requestFramePermissions": []
+}
